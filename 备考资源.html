@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026年3月备考资源中心 - 国际中文教师证书</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+        }
+        .tab-active {
+            border-bottom-color: #3b82f6;
+            color: #2563eb;
+        }
+        .tab-inactive {
+            border-color: transparent;
+        }
+        .fade-in {
+            animation: fadeIn 0.3s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen">
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 py-6">
+            <h1 class="text-3xl font-bold text-gray-800">📚 2026年3月备考资源中心</h1>
+            <p class="text-gray-600 mt-2">国际中文教师证书 · 基于历年真题高频考点整理</p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-8">
+        <!-- Important Notice -->
+        <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4 mb-8 rounded">
+            <div class="flex">
+                <div class="flex-shrink-0">
+                    <svg class="h-5 w-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+                    </svg>
+                </div>
+                <div class="ml-3">
+                    <p class="text-sm text-yellow-700">
+                        <strong>重要声明：</strong>本页面内容为基于2021-2025年真题高频考点整理的备考资料，仅供复习参考。
+                        真题命题具有保密性，无法真正预测未来考题。建议结合《国际中文教师证书考试大纲》进行全面复习。
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Stats -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <div class="text-3xl font-bold text-blue-600">71</div>
+                <div class="text-gray-600">真题题数（2021-2025）</div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <div class="text-3xl font-bold text-green-600">7</div>
+                <div class="text-gray-600">核心模块</div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <div class="text-3xl font-bold text-purple-600">100+</div>
+                <div class="text-gray-600">重点知识点</div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <div class="text-3xl font-bold text-orange-600">70</div>
+                <div class="text-gray-600">模拟练习题</div>
+            </div>
+        </div>
+
+        <!-- Tabs -->
+        <div class="mb-8">
+            <div class="border-b border-gray-200">
+                <nav class="-mb-px flex space-x-8" role="tablist">
+                    <button onclick="switchTab('topics')" id="tab-topics" 
+                        class="tab-active border-blue-500 text-blue-600 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm transition-colors duration-200">
+                        高频考点分析
+                    </button>
+                    <button onclick="switchTab('questions')" id="tab-questions"
+                        class="tab-inactive border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm transition-colors duration-200">
+                        模拟练习卷
+                    </button>
+                    <button onclick="switchTab('outline')" id="tab-outline"
+                        class="tab-inactive border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm transition-colors duration-200">
+                        知识点复习提纲
+                    </button>
+                    <button onclick="switchTab('tips')" id="tab-tips"
+                        class="tab-inactive border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm transition-colors duration-200">
+                        易错点警示
+                    </button>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Tab Content: High Frequency Topics -->
+        <section id="content-topics" class="tab-content fade-in">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                <span class="mr-2">📊</span> 高频考点分析
+            </h2>
+            <p class="text-gray-600 mb-6">基于71道真题（2021-2025）的统计分析，按出现频率和重要性排序</p>
+
+            <div class="space-y-6">
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex-1">
+                            <div class="flex items-center mb-2">
+                                <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded mr-2">优先级 1</span>
+                                <h3 class="text-xl font-semibold text-gray-800">词汇语法</h3>
+                            </div>
+                            <p class="text-gray-600 mb-2">词语辨析、词性、语法现象</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <span class="font-semibold text-gray-700 mr-2">出现频率：</span>
+                                <span class="font-bold text-orange-600 mr-4">12 题</span>
+                                <span class="font-semibold text-gray-700 mr-2">重要性：</span>
+                                <span>⭐⭐⭐⭐⭐</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h4 class="text-sm font-semibold text-gray-700 mb-2">详细考点：</h4>
+                        <ul class="space-y-1">
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>近义词辨析（如：已经/曾经、关于/对于）</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>成语及惯用语用法</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>介词、连词、助词的正确使用</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>动态助词"着、了、过"的区别</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>语气助词的语境判断</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>否定副词与程度副词的搭配</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex-1">
+                            <div class="flex items-center mb-2">
+                                <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded mr-2">优先级 2</span>
+                                <h3 class="text-xl font-semibold text-gray-800">语言学基础</h3>
+                            </div>
+                            <p class="text-gray-600 mb-2">语音、语序、句法分析</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <span class="font-semibold text-gray-700 mr-2">出现频率：</span>
+                                <span class="font-bold text-orange-600 mr-4">11 题</span>
+                                <span class="font-semibold text-gray-700 mr-2">重要性：</span>
+                                <span>⭐⭐⭐⭐⭐</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h4 class="text-sm font-semibold text-gray-700 mb-2">详细考点：</h4>
+                        <ul class="space-y-1">
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>汉语声调系统（四声、轻声、变调）</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>声母、韵母的发音特点</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>汉语语序规则（主谓宾、定状补）</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>句子成分分析方法</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>短语结构与功能</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>句型分类（陈述句、疑问句、祈使句）</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex-1">
+                            <div class="flex items-center mb-2">
+                                <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded mr-2">优先级 3</span>
+                                <h3 class="text-xl font-semibold text-gray-800">中国文化</h3>
+                            </div>
+                            <p class="text-gray-600 mb-2">传统节日、儒家思想、诗词、书法</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <span class="font-semibold text-gray-700 mr-2">出现频率：</span>
+                                <span class="font-bold text-orange-600 mr-4">10 题</span>
+                                <span class="font-semibold text-gray-700 mr-2">重要性：</span>
+                                <span>⭐⭐⭐⭐⭐</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h4 class="text-sm font-semibold text-gray-700 mb-2">详细考点：</h4>
+                        <ul class="space-y-1">
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>传统节日及习俗（春节、中秋、端午等）</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>儒家核心思想（仁、义、礼、智、信）</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>著名诗词名句及作者</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>书法流派及代表人物</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>历史人物及朝代顺序</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>中医、饮食文化等传统文化</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex-1">
+                            <div class="flex items-center mb-2">
+                                <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded mr-2">优先级 4</span>
+                                <h3 class="text-xl font-semibold text-gray-800">教学法</h3>
+                            </div>
+                            <p class="text-gray-600 mb-2">CLT、TBLT、TPR等教学方法</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <span class="font-semibold text-gray-700 mr-2">出现频率：</span>
+                                <span class="font-bold text-orange-600 mr-4">8 题</span>
+                                <span class="font-semibold text-gray-700 mr-2">重要性：</span>
+                                <span>⭐⭐⭐⭐⭐</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h4 class="text-sm font-semibold text-gray-700 mb-2">详细考点：</h4>
+                        <ul class="space-y-1">
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>交际教学法（CLT）的核心原则</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>任务型教学法（TBLT）的实施步骤</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>全身反应法（TPR）的适用场景</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>听说教学法的优缺点</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>教学方法的对比与选择</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>课堂活动的有效设计</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex-1">
+                            <div class="flex items-center mb-2">
+                                <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded mr-2">优先级 5</span>
+                                <h3 class="text-xl font-semibold text-gray-800">教育学基础</h3>
+                            </div>
+                            <p class="text-gray-600 mb-2">Krashen、Vygotsky、学习动机</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <span class="font-semibold text-gray-700 mr-2">出现频率：</span>
+                                <span class="font-bold text-orange-600 mr-4">7 题</span>
+                                <span class="font-semibold text-gray-700 mr-2">重要性：</span>
+                                <span>⭐⭐⭐⭐⭐</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h4 class="text-sm font-semibold text-gray-700 mb-2">详细考点：</h4>
+                        <ul class="space-y-1">
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>Krashen输入假说（i+1理论）</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>Vygotsky最近发展区理论</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>学习动机类型及激发策略</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>认知学习理论与建构主义</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>个体差异与学习风格</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>教学目标的制定与评估</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex-1">
+                            <div class="flex items-center mb-2">
+                                <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded mr-2">优先级 6</span>
+                                <h3 class="text-xl font-semibold text-gray-800">汉字学</h3>
+                            </div>
+                            <p class="text-gray-600 mb-2">六书、造字法、象形字</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <span class="font-semibold text-gray-700 mr-2">出现频率：</span>
+                                <span class="font-bold text-orange-600 mr-4">6 题</span>
+                                <span class="font-semibold text-gray-700 mr-2">重要性：</span>
+                                <span>⭐⭐⭐⭐</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h4 class="text-sm font-semibold text-gray-700 mb-2">详细考点：</h4>
+                        <ul class="space-y-1">
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>六书分类（象形、指事、会意、形声、转注、假借）</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>常用字的造字法分析</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>笔画顺序与笔顺规则</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>偏旁部首的分类与功能</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>形声字的声旁与形旁</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>汉字演变的历史过程</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex-1">
+                            <div class="flex items-center mb-2">
+                                <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded mr-2">优先级 7</span>
+                                <h3 class="text-xl font-semibold text-gray-800">跨文化交际</h3>
+                            </div>
+                            <p class="text-gray-600 mb-2">文化维度、文化适应、语用失误</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <span class="font-semibold text-gray-700 mr-2">出现频率：</span>
+                                <span class="font-bold text-orange-600 mr-4">5 题</span>
+                                <span class="font-semibold text-gray-700 mr-2">重要性：</span>
+                                <span>⭐⭐⭐⭐</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h4 class="text-sm font-semibold text-gray-700 mb-2">详细考点：</h4>
+                        <ul class="space-y-1">
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>Hofstede文化维度理论</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>高语境与低语境文化差异</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>文化适应理论与阶段</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>语用失误的典型案例</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>非语言交际的差异</li>
+                            <li class="flex items-start text-sm text-gray-600"><span class="mr-2">•</span>跨文化交际能力的培养</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trend Analysis -->
+            <div class="mt-8 bg-white rounded-lg shadow-md p-6">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">📈 命题趋势分析</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div>
+                        <h4 class="font-semibold text-gray-700 mb-2">难度分布</h4>
+                        <ul class="space-y-1 text-sm text-gray-600">
+                            <li>• 基础题：约60%（概念理解、知识记忆）</li>
+                            <li>• 中等题：约30%（应用分析、案例判断）</li>
+                            <li>• 较难题：约10%（综合分析、理论运用）</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-700 mb-2">年份趋势</h4>
+                        <ul class="space-y-1 text-sm text-gray-600">
+                            <li>• 语言学、教学法比重持续增加</li>
+                            <li>• 跨文化交际内容逐年丰富</li>
+                            <li>• 教学设计类题目更注重实践性</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-700 mb-2">命题特点</h4>
+                        <ul class="space-y-1 text-sm text-gray-600">
+                            <li>• 注重理论与教学实践结合</li>
+                            <li>• 案例分析类题目增多</li>
+                            <li>• 知识点交叉考查明显</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tab Content: Sample Questions -->
+        <section id="content-questions" class="tab-content hidden fade-in">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                <span class="mr-2">📝</span> 模拟练习卷样题
+            </h2>
+            <p class="text-gray-600 mb-6">以下展示部分样题，完整模拟卷请参考文档</p>
+
+            <div class="bg-white rounded-lg shadow-md p-6 mb-4">
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800">2026年模拟练习卷</h3>
+                        <p class="text-gray-600">总分：150分 | 时长：120分钟 | 题量：70题</p>
+                    </div>
+                    <div class="flex space-x-2">
+                        <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded">单选题 50题</span>
+                        <span class="bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded">多选题 5题</span>
+                        <span class="bg-purple-100 text-purple-800 text-xs font-semibold px-2.5 py-0.5 rounded">判断题 10题</span>
+                        <span class="bg-orange-100 text-orange-800 text-xs font-semibold px-2.5 py-0.5 rounded">填空题 5题</span>
+                    </div>
+                </div>
+
+                <div class="space-y-8">
+                    <!-- Question 1 -->
+                    <div class="border-l-4 border-blue-500 pl-4">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-gray-100 text-gray-800 text-xs font-semibold px-2.5 py-0.5 rounded mr-2">单选题</span>
+                            <span class="text-sm text-gray-500">第 1 题</span>
+                        </div>
+                        <p class="text-gray-800 mb-3">下列词语中，"曾经"和"已经"用法正确的是：</p>
+                        <div class="space-y-2 mb-3">
+                            <div class="flex items-center">
+                                <input type="radio" name="q1" class="mr-2" />
+                                <span class="text-sm text-gray-600">A. 我曾经去过北京，已经十年了</span>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" name="q1" class="mr-2" />
+                                <span class="text-sm text-gray-600">B. 我已经去过北京，曾经十年了</span>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" name="q1" class="mr-2" />
+                                <span class="text-sm text-gray-600">C. 我曾经去过北京，已经回来了</span>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" name="q1" class="mr-2" />
+                                <span class="text-sm text-gray-600">D. 我已经去过北京，曾经回来了</span>
+                            </div>
+                        </div>
+                        <div class="bg-green-50 border border-green-200 rounded p-3">
+                            <p class="text-sm text-green-800"><strong>参考答案：</strong>A</p>
+                            <p class="text-sm text-green-700 mt-1"><strong>解析：</strong>"曾经"表示过去有过某种经历，"已经"表示动作完成并持续到说话时。A句中"曾经"表示去过北京的经历，"已经"表示距离上次去已经十年了，用法正确。</p>
+                        </div>
+                    </div>
+
+                    <!-- Question 2 -->
+                    <div class="border-l-4 border-blue-500 pl-4">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-gray-100 text-gray-800 text-xs font-semibold px-2.5 py-0.5 rounded mr-2">单选题</span>
+                            <span class="text-sm text-gray-500">第 2 题</span>
+                        </div>
+                        <p class="text-gray-800 mb-3">下列关于汉语声调的说法，正确的是：</p>
+                        <div class="space-y-2 mb-3">
+                            <div class="flex items-center">
+                                <input type="radio" name="q2" class="mr-2" />
+                                <span class="text-sm text-gray-600">A. 轻声是第四声</span>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" name="q2" class="mr-2" />
+                                <span class="text-sm text-gray-600">B. 汉语只有四个声调</span>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" name="q2" class="mr-2" />
+                                <span class="text-sm text-gray-600">C. 声调具有区别意义的作用</span>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" name="q2" class="mr-2" />
+                                <span class="text-sm text-gray-600">D. 轻声没有实际意义</span>
+                            </div>
+                        </div>
+                        <div class="bg-green-50 border border-green-200 rounded p-3">
+                            <p class="text-sm text-green-800"><strong>参考答案：</strong>C</p>
+                            <p class="text-sm text-green-700 mt-1"><strong>解析：</strong>汉语声调具有区别意义的作用，不同的声调可以改变词的意义。A错，轻声不是第四声；B错，汉语除四个基本声调外，还有轻声；D错，轻声也有语法和意义功能。</p>
+                        </div>
+                    </div>
+
+                    <!-- Question 3 -->
+                    <div class="border-l-4 border-green-500 pl-4">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded mr-2">多选题</span>
+                            <span class="text-sm text-gray-500">第 3 题</span>
+                        </div>
+                        <p class="text-gray-800 mb-3">儒家"五常"指的是：</p>
+                        <div class="space-y-2 mb-3">
+                            <div class="flex items-center">
+                                <input type="checkbox" class="mr-2" />
+                                <span class="text-sm text-gray-600">A. 仁</span>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="checkbox" class="mr-2" />
+                                <span class="text-sm text-gray-600">B. 义</span>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="checkbox" class="mr-2" />
+                                <span class="text-sm text-gray-600">C. 礼</span>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="checkbox" class="mr-2" />
+                                <span class="text-sm text-gray-600">D. 智</span>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="checkbox" class="mr-2" />
+                                <span class="text-sm text-gray-600">E. 信</span>
+                            </div>
+                        </div>
+                        <div class="bg-green-50 border border-green-200 rounded p-3">
+                            <p class="text-sm text-green-800"><strong>参考答案：</strong>ABCDE</p>
+                            <p class="text-sm text-green-700 mt-1"><strong>解析：</strong>儒家"五常"指仁、义、礼、智、信，是儒家道德伦理的核心内容。</p>
+                        </div>
+                    </div>
+
+                    <!-- Question 4 -->
+                    <div class="border-l-4 border-purple-500 pl-4">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-purple-100 text-purple-800 text-xs font-semibold px-2.5 py-0.5 rounded mr-2">判断题</span>
+                            <span class="text-sm text-gray-500">第 4 题</span>
+                        </div>
+                        <p class="text-gray-800 mb-3">Krashen的输入假说认为，学习者只要接受足够的语言输入，就能自然习得语言。</p>
+                        <div class="space-y-2 mb-3">
+                            <div class="flex items-center">
+                                <input type="radio" name="q4" class="mr-2" />
+                                <span class="text-sm text-gray-600">正确</span>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" name="q4" class="mr-2" />
+                                <span class="text-sm text-gray-600">错误</span>
+                            </div>
+                        </div>
+                        <div class="bg-green-50 border border-green-200 rounded p-3">
+                            <p class="text-sm text-green-800"><strong>参考答案：</strong>错误</p>
+                            <p class="text-sm text-green-700 mt-1"><strong>解析：</strong>Krashen的输入假说强调输入必须是可理解的（i+1），并且需要在低焦虑的情感过滤状态下才能有效习得，不是简单的"足够输入"就能自然习得。</p>
+                        </div>
+                    </div>
+
+                    <!-- Question 5 -->
+                    <div class="border-l-4 border-orange-500 pl-4">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-orange-100 text-orange-800 text-xs font-semibold px-2.5 py-0.5 rounded mr-2">填空题</span>
+                            <span class="text-sm text-gray-500">第 5 题</span>
+                        </div>
+                        <p class="text-gray-800 mb-3">六书中，用两个或两个以上的字组合起来表示一个新意义的方法是______。</p>
+                        <div class="mb-3">
+                            <input type="text" class="border border-gray-300 rounded px-3 py-2 w-full max-w-md" placeholder="请输入答案" />
+                        </div>
+                        <div class="bg-green-50 border border-green-200 rounded p-3">
+                            <p class="text-sm text-green-800"><strong>参考答案：</strong>会意</p>
+                            <p class="text-sm text-green-700 mt-1"><strong>解析：</strong>会意是用两个或两个以上的字组合起来表示一个新意义的造字法，如"休"（人靠在树旁休息）、"明"（日和月组合表示光明）。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tab Content: Study Outline -->
+        <section id="content-outline" class="tab-content hidden fade-in">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                <span class="mr-2">📖</span> 知识点复习提纲
+            </h2>
+            <p class="text-gray-600 mb-6">系统化复习框架，包含100+重点知识点</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="inline-block bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded mb-3">语言学</div>
+                    <ul class="space-y-2">
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>语音学：声调、声母、韵母</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>词汇学：词的结构、语义场</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>句法学：句子成分、句型</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>语用学：言语行为、语境</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="inline-block bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded mb-3">词汇语法</div>
+                    <ul class="space-y-2">
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>词语辨析（近义词、反义词）</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>虚词：介词、连词、助词</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>语法范畴：时、体、态</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>句式：把字句、被字句</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="inline-block bg-purple-100 text-purple-800 text-xs font-semibold px-2.5 py-0.5 rounded mb-3">中国文化</div>
+                    <ul class="space-y-2">
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>哲学思想：儒家、道家、佛家</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>文学艺术：诗词、书法、绘画</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>传统节日及习俗</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>历史人物及朝代</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="inline-block bg-orange-100 text-orange-800 text-xs font-semibold px-2.5 py-0.5 rounded mb-3">汉字学</div>
+                    <ul class="space-y-2">
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>六书分类及造字法</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>笔画顺序与笔顺规则</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>偏旁部首系统</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>汉字演变历史</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="inline-block bg-red-100 text-red-800 text-xs font-semibold px-2.5 py-0.5 rounded mb-3">教学法</div>
+                    <ul class="space-y-2">
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>交际教学法（CLT）</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>任务型教学法（TBLT）</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>全身反应法（TPR）</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>听说法、视听法</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="inline-block bg-pink-100 text-pink-800 text-xs font-semibold px-2.5 py-0.5 rounded mb-3">教育学基础</div>
+                    <ul class="space-y-2">
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>Krashen输入假说</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>Vygotsky最近发展区</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>学习动机理论</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>认知学习理论</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="inline-block bg-indigo-100 text-indigo-800 text-xs font-semibold px-2.5 py-0.5 rounded mb-3">跨文化交际</div>
+                    <ul class="space-y-2">
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>文化维度理论</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>高/低语境文化</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>文化适应理论</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>语用失误案例</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="inline-block bg-teal-100 text-teal-800 text-xs font-semibold px-2.5 py-0.5 rounded mb-3">教学设计</div>
+                    <ul class="space-y-2">
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>教学目标制定</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>教学环节设计</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>教学活动组织</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>教学评估方法</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="inline-block bg-cyan-100 text-cyan-800 text-xs font-semibold px-2.5 py-0.5 rounded mb-3">测试评估</div>
+                    <ul class="space-y-2">
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>语言测试类型</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>效度与信度</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>成绩测试与水平测试</li>
+                        <li class="flex items-start text-sm text-gray-600"><span class="mr-2 text-gray-400">•</span>评估方法与反馈</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Study Tips -->
+            <div class="mt-8 bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg shadow-md p-6">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">💡 复习建议</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-semibold text-gray-700 mb-2">30天复习时间分配</h4>
+                        <ul class="space-y-1 text-sm text-gray-600">
+                            <li>第1-5天：语言学、词汇语法基础（重中之重）</li>
+                            <li>第6-10天：中国文化、汉字学</li>
+                            <li>第11-15天：教学法、教育学基础</li>
+                            <li>第16-20天：跨文化交际、教学设计</li>
+                            <li>第21-25天：综合练习、模拟测试</li>
+                            <li>第26-30天：查漏补缺、考前冲刺</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-700 mb-2">答题技巧</h4>
+                        <ul class="space-y-1 text-sm text-gray-600">
+                            <li>• 认真审题，看清题型要求</li>
+                            <li>• 排除法应对单选题</li>
+                            <li>• 多选题宁可少选不要多选</li>
+                            <li>• 判断题注意"绝对"、"总是"等绝对化表述</li>
+                            <li>• 填空题注意专业术语的准确性</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tab Content: Common Mistakes -->
+        <section id="content-tips" class="tab-content hidden fade-in">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                <span class="mr-2">⚠️</span> 易错点警示
+            </h2>
+
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <div class="space-y-4">
+                    <div class="flex items-start border-l-4 border-red-400 pl-4">
+                        <div class="flex-1">
+                            <p class="text-red-600 font-medium">1. 混淆"曾经"和"已经"的用法</p>
+                            <p class="text-gray-600 text-sm mt-1">💡 曾经强调过去的经历，已经强调动作完成</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start border-l-4 border-red-400 pl-4">
+                        <div class="flex-1">
+                            <p class="text-red-600 font-medium">2. 误认为轻声是第四声</p>
+                            <p class="text-gray-600 text-sm mt-1">💡 轻声是特殊的声调现象，不是第四声</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start border-l-4 border-red-400 pl-4">
+                        <div class="flex-1">
+                            <p class="text-red-600 font-medium">3. 多选题盲目多选</p>
+                            <p class="text-gray-600 text-sm mt-1">💡 不确定的选项宁可不选，避免倒扣分</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start border-l-4 border-red-400 pl-4">
+                        <div class="flex-1">
+                            <p class="text-red-600 font-medium">4. 忽视理论的实际应用</p>
+                            <p class="text-gray-600 text-sm mt-1">💡 注意理解理论与教学实践的结合</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start border-l-4 border-red-400 pl-4">
+                        <div class="flex-1">
+                            <p class="text-red-600 font-medium">5. 混淆"六书"分类</p>
+                            <p class="text-gray-600 text-sm mt-1">💡 重点掌握会意、形声的区别</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start border-l-4 border-red-400 pl-4">
+                        <div class="flex-1">
+                            <p class="text-red-600 font-medium">6. 忽略文化差异的细节</p>
+                            <p class="text-gray-600 text-sm mt-1">💡 注意高语境与低语境文化的具体表现</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start border-l-4 border-red-400 pl-4">
+                        <div class="flex-1">
+                            <p class="text-red-600 font-medium">7. 答题速度过快</p>
+                            <p class="text-gray-600 text-sm mt-1">💡 合理分配时间，单选题每题不超过1分钟</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-gray-300">© 2026 国际中文教师证书备考资源中心</p>
+            <p class="text-gray-400 text-sm mt-2">基于历年真题高频考点整理，仅供学习参考</p>
+        </div>
+    </footer>
+
+    <script>
+        function switchTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => {
+                content.classList.add('hidden');
+            });
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('[id^="tab-"]');
+            tabs.forEach(tab => {
+                tab.classList.remove('tab-active');
+                tab.classList.add('tab-inactive');
+            });
+
+            // Show selected tab content
+            const selectedContent = document.getElementById(`content-${tabName}`);
+            if (selectedContent) {
+                selectedContent.classList.remove('hidden');
+            }
+
+            // Add active class to selected tab
+            const selectedTab = document.getElementById(`tab-${tabName}`);
+            if (selectedTab) {
+                selectedTab.classList.remove('tab-inactive');
+                selectedTab.classList.add('tab-active');
+            }
+        }
+    </script>
+</body>
+</html>
